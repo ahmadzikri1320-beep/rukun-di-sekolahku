@@ -58,7 +58,7 @@ export interface QuizQuestion {
   explanation: string;
 }
 
-export const HERO_IMAGE_PATH = '/src/assets/images/hero_school_diorama_1795399421124.jpg';
+export const HERO_IMAGE_PATH = './src/assets/images/hero_school_diorama_1795399421124.jpg';
 
 export const SCHOOL_LOCATIONS: SchoolLocationData[] = [
   {
