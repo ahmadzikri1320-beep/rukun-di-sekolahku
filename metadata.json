@@ -1,0 +1,6 @@
+{
+  "name": "Rukun di Sekolahku",
+  "description": "Media pembelajaran interaktif 3D miniatur sekolah dasar dengan materi Hidup Rukun di Sekolah untuk siswa kelas 2 SD.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
